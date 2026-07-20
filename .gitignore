@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.env
+
+.vscode/
+
+coverage/
+
+*.log
+
+.chroma/
+
+.DS_Store
